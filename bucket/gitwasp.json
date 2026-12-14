@@ -1,19 +1,19 @@
 {
-    "version": "0.3.0",
+    "version": "0.4.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Jehudavd/gitwasp/releases/download/v0.3.0/gitwasp_0.3.0_windows_amd64.zip",
+            "url": "https://github.com/Jehudavd/gitwasp/releases/download/v0.4.0/gitwasp_0.4.0_windows_amd64.zip",
             "bin": [
                 "gitwasp.exe"
             ],
-            "hash": "aa3d8ae84cc0ceeb2d0f63ae6c0300304e8a77047c18f55fc654de478575d807"
+            "hash": "8bb1964725a19e2391dab6046c1830ac14deac121d2e917fd09a250cb0926c45"
         },
         "arm64": {
-            "url": "https://github.com/Jehudavd/gitwasp/releases/download/v0.3.0/gitwasp_0.3.0_windows_arm64.zip",
+            "url": "https://github.com/Jehudavd/gitwasp/releases/download/v0.4.0/gitwasp_0.4.0_windows_arm64.zip",
             "bin": [
                 "gitwasp.exe"
             ],
-            "hash": "5d65335b7c3a24820e921fffda672d9b6b9d778e4614161802a4a33b1f7fc22a"
+            "hash": "39acd7051a09133cc9fe4790a4981b9cda68579619aabf96866f23e023742162"
         }
     },
     "homepage": "https://github.com/Jehudavd/gitwasp",
