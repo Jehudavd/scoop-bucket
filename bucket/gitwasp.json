@@ -1,22 +1,22 @@
 {
-    "version": "0.4.0",
+    "version": "0.5.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Jehudavd/gitwasp/releases/download/v0.4.0/gitwasp_0.4.0_windows_amd64.zip",
+            "url": "https://github.com/Jehudavd/gitwasp/releases/download/v0.5.0/gitwasp_0.5.0_windows_amd64.zip",
             "bin": [
                 "gitwasp.exe"
             ],
-            "hash": "8bb1964725a19e2391dab6046c1830ac14deac121d2e917fd09a250cb0926c45"
+            "hash": "095f6605a16af795f42a4df473296c6cfe04c1041f4de5769fd195ff3525f69d"
         },
         "arm64": {
-            "url": "https://github.com/Jehudavd/gitwasp/releases/download/v0.4.0/gitwasp_0.4.0_windows_arm64.zip",
+            "url": "https://github.com/Jehudavd/gitwasp/releases/download/v0.5.0/gitwasp_0.5.0_windows_arm64.zip",
             "bin": [
                 "gitwasp.exe"
             ],
-            "hash": "39acd7051a09133cc9fe4790a4981b9cda68579619aabf96866f23e023742162"
+            "hash": "b56ce9547b316f15aca68aa4de77f8bdb69cdce9ddffb4b7277341816c38e2b0"
         }
     },
     "homepage": "https://github.com/Jehudavd/gitwasp",
     "license": "MIT",
-    "description": "Pre-clone, pre-extract, and pre-open static security inspector for untrusted Git repos and ZIP archives"
+    "description": "Pre-clone, pre-extract, and pre-open static security inspector for untrusted Git repos and archives"
 }
